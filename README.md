@@ -1,6 +1,6 @@
 # Mi solución al reto de Frontend Mentor - Social Links Profile
 
-Este es mi primer reto completado de Frontend Mentor. Lo hice para practicar flexbox  y cómo estructurar bien un sitio sencillo con HTML y CSS.
+ Reto completado de Frontend Mentor. Lo hice para practicar flexbox  y cómo estructurar bien un sitio sencillo con HTML y CSS.
 
 ### Lo que aprendí:
 * A usar variables en CSS para los colores (muy útil y simplifica todo).
