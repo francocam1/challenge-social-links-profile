@@ -9,9 +9,5 @@
 
 
 ### Ver el proyecto:
-Podés ver el sitio acá: [https://francocam1.github.io/challenge-social-links-profile/](https://francocam1.github.io/challenge-social-links-profile/)
-
-
----
-Hecho por francocam1 xd
+Podés ver el sitio: [aca](https://francocam1.github.io/challenge-social-links-profile/)
 
